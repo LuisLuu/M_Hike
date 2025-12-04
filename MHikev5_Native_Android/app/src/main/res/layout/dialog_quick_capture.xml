@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="20dp"
+    app:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Moment Captured!"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#4CAF50"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <ImageView
+            android:id="@+id/imgCapturePreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@android:drawable/ic_menu_camera"
+            android:background="#EEEEEE"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvCaptureData"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Time: --:--\nLocation: --, --"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp"
+            android:textColor="#555555"/>
+
+        <EditText
+            android:id="@+id/etCaptureName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Name this memory..."
+            android:background="@android:color/transparent"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:textSize="16sp"/>
+
+        <Button
+            android:id="@+id/btnCloseDialog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Awesome!"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginTop="20dp"/>
+
+
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

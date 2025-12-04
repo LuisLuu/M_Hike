@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="M_Hike.MainPage"
+             BackgroundColor="#E0E0E0">
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="30">
+
+            <Label Text="M-Hike (Cross Platform)"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="Black" 
+                   HorizontalOptions="Center" />
+
+            <Entry x:Name="EntName" 
+                   Placeholder="Hike Name" 
+                   BackgroundColor="White"
+                   TextColor="Black"
+                   PlaceholderColor="Gray"
+                   HeightRequest="50"/>
+
+            <Entry x:Name="EntLocation" 
+                   Placeholder="Location" 
+                   BackgroundColor="White"
+                   TextColor="Black"
+                   PlaceholderColor="Gray"
+                   HeightRequest="50"/>
+
+            <DatePicker x:Name="DpDate" 
+                        BackgroundColor="White"
+                        TextColor="Black"
+                        HeightRequest="50"/>
+
+            <Entry x:Name="EntLength" 
+                   Placeholder="Length (km)" 
+                   Keyboard="Numeric" 
+                   BackgroundColor="White"
+                   TextColor="Black"
+                   PlaceholderColor="Gray"
+                   HeightRequest="50"/>
+
+            <Picker x:Name="PckDifficulty" 
+                    Title="Select Difficulty" 
+                    BackgroundColor="White"
+                    TextColor="Black"
+                    TitleColor="Gray"
+                    HeightRequest="50">
+                <Picker.Items>
+                    <x:String>Easy</x:String>
+                    <x:String>Moderate</x:String>
+                    <x:String>Hard</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Editor x:Name="EdDescription" 
+                    Placeholder="Description" 
+                    HeightRequest="100" 
+                    BackgroundColor="White"
+                    TextColor="Black"
+                    PlaceholderColor="Gray"/>
+
+            <Button Text="SAVE HIKE" 
+                    Clicked="OnSaveClicked"
+                    BackgroundColor="#4CAF50"
+                    TextColor="White"
+                    CornerRadius="20"
+                    FontAttributes="Bold"
+                    HeightRequest="50"/>
+
+            <Label Text="Saved Hikes" 
+                   FontSize="20" 
+                   FontAttributes="Bold" 
+                   TextColor="Black"
+                   Margin="0,20,0,10"/>
+
+            <CollectionView x:Name="CollHikes" HeightRequest="300">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame Margin="0,5" Padding="15" CornerRadius="10" BackgroundColor="White" BorderColor="Transparent">
+                            <VerticalStackLayout>
+                                <Label Text="{Binding Name}" FontSize="18" FontAttributes="Bold" TextColor="Black"/>
+                                <Label Text="{Binding Location}" FontSize="14" TextColor="#555555"/>
+                                <Label Text="{Binding Difficulty}" FontSize="12" TextColor="#4CAF50" FontAttributes="Bold"/>
+                            </VerticalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,15 @@
+# Android junk
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+*.iml
+.DS_Store
+
+# Visual Studio / MAUI junk
+.vs/
+bin/
+obj/
+*.user
+*.suo
